@@ -10,6 +10,9 @@ Resident Maintenance Request Portal
       <button className="cursor-pointer" onClick={()=>{navigate("/")}}>
         Home
       </button>
+      <button className="cursor-pointer" onClick={()=>{navigate("/login")}}>
+        Home
+      </button>
     </div>
   );
 };
