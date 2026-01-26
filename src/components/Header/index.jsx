@@ -1,4 +1,6 @@
 import { useNavigate } from "react-router-dom";
+import Icon from '@mdi/react';
+import { mdiAccount } from '@mdi/js';
 
 const Navbar = () => {
     const navigate = useNavigate();
@@ -7,12 +9,15 @@ const Navbar = () => {
       <h1 className="font-semibold text-sm md:text-base">
 Resident Maintenance Request Portal
 </h1>
-      <button className="cursor-pointer" onClick={()=>{navigate("/")}}>
-        Home
-      </button>
-      <button className="cursor-pointer" onClick={()=>{navigate("/login")}}>
-        Home
-      </button>
+<div className="flex items-center gap-8">
+  <button className="cursor-pointer" onClick={() => navigate("/")}>
+    Home
+  </button>
+
+  <button className="cursor-pointer" onClick={() => navigate("/login")}>
+    <Icon path={mdiAccount} size={1} />
+  </button>
+</div>
     </div>
   );
 };
