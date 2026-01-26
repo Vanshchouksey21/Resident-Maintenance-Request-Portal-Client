@@ -1,1 +1,1 @@
-export const maintenanceRequest = "https://resident-maintenance-request-portal.onrender.com/"
+export const maintenanceRequest = "https://resident-maintenance-request-portal.onrender.com"
